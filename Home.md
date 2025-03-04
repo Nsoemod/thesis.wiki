@@ -23,6 +23,6 @@ Welcome to the thesis wiki!
    4. https://doi.org/10.1038/s41592-023-02151-z
 
 * Meeting for MSc students in PURRlab: Thursdays as 12 - room 4A09
-    > Possibly also interesting to listen in on PhD meeting on Thursdays at 10
+    *  Possibly also interesting to listen in on PhD meeting on Thursdays at 10
 
 * 'Random' note: Values reflected in ML often not concerned with ethics or moral consideration - critique 
