@@ -16,6 +16,7 @@ Welcome to the thesis wiki!
 * 'Form' of meta-database to result from the project -> just a .csv file
 
 * Use NVivo (or Taguette, open source) to code framework for knowledge extraction of articles
+   * Get NVivo license from ITU -> look into docs/tutorials
 
 * Literature (further reading):
    1. References from arXiv:2407.08188v1 and arXiv:2203.04706v2
