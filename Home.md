@@ -3,6 +3,7 @@ Welcome to the thesis wiki!
 ## Notes from supervision meeting Tuesday 25th of February**
 
 * Make GitHub for project notes and code
+   * Initiating that now
 
 * Decide on which conferences and time period to query literature (databases/datasheets) from 
    1. Conference on Computer Vision and Pattern Recognition (CVPR)
