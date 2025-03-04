@@ -9,7 +9,7 @@ Welcome to the thesis wiki!
    1. Conference on Computer Vision and Pattern Recognition (CVPR)
    2. Association for Computational Linguistics (ACL)
    3. Conference on Neural Information Processing Systems (NeurIPS)
-   4. Think about a decade - 2015-2025 ish
+   4. Think about a decade - 2010-2025 ish
 
 * Define reading / annotation / analysis process
 
