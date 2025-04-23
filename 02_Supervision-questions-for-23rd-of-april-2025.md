@@ -30,11 +30,11 @@ Futhermore, I've added some additional columns that I find relevant to my projec
 
 I've also been coding/annotating a few articles in NVivo. So far, I have 7 codes:
 * 'Representativity': Sections that refer to claims about the representative nature of the dataset, using variations of the word 'represent'.
-* 'Representativity language': Sections that talk about representativity without using the specific wording.
+    * 'Representativity language': Sections that talk about representativity without using the specific wording.
 * 'Similarity': Sections that claim any sort of similarity between the dataset and other data or phenomena, using variations of the word 'similar'.
-* 'Similarity language': Sections that refer to similarity without using the specific wording.
+    * 'Similarity language': Sections that refer to similarity without using the specific wording.
 * 'Diversity': Sections that describe any sort of diversity qualities of the dataset, using variations of the word 'diverse'.
-* 'Diversity language': Sections that talk about diversity without using the specific wording.
+    * 'Diversity language': Sections that talk about diversity without using the specific wording.
 * 'Interesting and-or relevant': Random sections that seem worth noting, eg. sections pertaining to the database being a 'living review'.
 
 CSV:
