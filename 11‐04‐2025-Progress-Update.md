@@ -16,7 +16,7 @@ I've also been coding/annotating a few articles in NVivo. So far, I have 7 codes
 * 'Similarity language': Sections that refer to similarity without using the specific wording.
 * 'Diversity': Sections that describe any sort of diversity qualities of the dataset, using variations of the word 'diverse'.
 * 'Diversity language': Sections that talk about diversity without using the specific wording.
-* 'Interesting and-or relevant': Random sections that seem worth noting.
+* 'Interesting and-or relevant': Random sections that seem worth noting, eg. sections pertaining to the database being a 'living review'.
 
 CSV:
 [cleaned_dataset_v1.csv](https://github.com/user-attachments/files/19709607/cleaned_dataset_v1.csv)
