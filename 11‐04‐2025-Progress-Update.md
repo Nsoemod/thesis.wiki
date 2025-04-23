@@ -1,4 +1,7 @@
-I've made a csv file with what I felt like was the relevant metadata from all the articles I've scraped from NeurIPS, ACL and CVPR. Futhermore, I've added some additional columns that I find relevant to my project:
+I've made a csv file with what I felt like was the relevant metadata from all the articles I've scraped from NeurIPS, ACL and CVPR. 
+* ['Key', 'Item Type', 'Publication Year', 'Author', 'Title', 'Publication Title', 'DOI', 'Url', 'Abstract Note', 'Date', 'Conference Name', 'source_file']
+
+Futhermore, I've added some additional columns that I find relevant to my project:
 * 'Field' = what the intended subject matter of the database is, e.g. chemistry, medicine, pose recognition.
 * 'Novel Database' = whether the article introduces a novel database, builds on an existing database or doesn't introduce any new data. 
 * 'Representativity Mentions' = some kind of recap of representativity language present in the article. Not sure if it should just be and integer or more in depth.
