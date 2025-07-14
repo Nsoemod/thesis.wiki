@@ -85,6 +85,9 @@ sources:
 * Geometric
     * Evaluation of similarity by volumetric perspective (data points as vectors in a space)
 
+* Novelty function
+    * Similarity function specialized to the present data (might never be relevant?)
+
 * Assertive acclaim
     * Claiming similarity without justification
 
