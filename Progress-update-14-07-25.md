@@ -49,7 +49,7 @@
     * No explanation of what the data represents
 
 source:  
-"Data Representativity for Machine Learning and AI Systems", https://arxiv.org/abs/2203.04706
+1. "Data Representativity for Machine Learning and AI Systems", https://arxiv.org/abs/2203.04706
 
 ### Diversity
 
@@ -73,8 +73,8 @@ source:
 
 
 sources:
-"Data Representativity for Machine Learning and AI Systems", https://arxiv.org/abs/2203.04706
-"How to be Fair and Diverse?", https://arxiv.org/abs/1610.07183
+1. "Data Representativity for Machine Learning and AI Systems", https://arxiv.org/abs/2203.04706
+2. "How to be Fair and Diverse?", https://arxiv.org/abs/1610.07183
 
 
 ### Similarity
@@ -93,5 +93,5 @@ sources:
 
 
 sources:
-"A Survey of Binary Similarity and Distance Measures", https://www.iiisci.org/journal/pdv/sci/pdfs/gs315jg.pdf
-"A Survey on Metric Learning for Feature Vectors and Structured Data", https://arxiv.org/abs/1306.6709
+1. "A Survey of Binary Similarity and Distance Measures", https://www.iiisci.org/journal/pdv/sci/pdfs/gs315jg.pdf
+2. "A Survey on Metric Learning for Feature Vectors and Structured Data", https://arxiv.org/abs/1306.6709
