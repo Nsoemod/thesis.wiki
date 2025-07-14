@@ -80,7 +80,7 @@ sources:
 ### Similarity
 
 * Combinatorial
-    * Evaluating similarity based on combinatorial information.
+    * Evaluating similarity based on combinatorial information (feature-based).
 
 * Geometric
     * Evaluation of similarity by volumetric perspective (data points as vectors in a space)
