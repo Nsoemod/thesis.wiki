@@ -10,7 +10,7 @@
     * Annotated a few articles with updated codes.
 
 * What did you struggle with?
-    * Focus is always a struggle at some point of the week :)
+    * Focus is always a struggle at some point (or multiple) during the week :)
 
 * What would you like to work on next week?
     * Coding articles in NVivo.
