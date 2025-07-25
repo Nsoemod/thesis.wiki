@@ -29,3 +29,4 @@
         * Update methodology to what has/is being done
         * Remove conferences no longer present in article
     * Use article keywords to group them by field and make sure to represent a broad spectrum in the annotated/coded articles 
+        * Keep annotating/coding more articles
