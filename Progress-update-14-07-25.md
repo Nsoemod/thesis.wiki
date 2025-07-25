@@ -19,7 +19,12 @@
     * Feedback on whether the identified notions for 'diversity' and 'similarity' seem reasonable.
 
 * What are the agreements after this meeting? (to fill in after the meeting)
-    * 
+    * Use openreview.net API to download NeurIPS2024 Benchmarks and Datasets track articles WITH keywords
+    * Search fulltext of all articles for mentions of representativity, diversity and similarity words
+        * Do some data analytics on results
+    * Do some analytics on keywords (wordcloud, e.g.)
+    * Start thesis article on overleaf -> write results there
+
 
 ## Identified Notions
 
