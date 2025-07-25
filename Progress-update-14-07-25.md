@@ -22,7 +22,7 @@
     * Use openreview.net API to download NeurIPS2024 Benchmarks and Datasets track articles WITH keywords
     * Search fulltext of all articles for mentions of representativity, diversity and similarity words
         * Do some data analytics on results
-    * Do some analytics on keywords (wordcloud, e.g.)
+    * Do some analytics/visualization on keywords (wordcloud, e.g.)
     * Start thesis article on overleaf -> write results there
 
 
