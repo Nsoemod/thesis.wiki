@@ -22,4 +22,10 @@
     * Any pointers on logical next steps?
 
 * What are the agreements after this meeting? (to fill in after the meeting)
-    * 
+    * Results from fulltext search seems a bit bloated - try to fix
+        * Remove bibliography from fulltext search
+        * Narrow search terms a bit? if possible
+    * Update thesis document
+        * Update methodology to what has/is being done
+        * Remove conferences no longer present in article
+    * Use article keywords to group them by field and make sure to represent a broad spectrum in the annotated/coded articles 
