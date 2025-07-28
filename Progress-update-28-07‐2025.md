@@ -25,4 +25,4 @@
     * Any pointers on logical next steps, again :)
 
 * What are the agreements after this meeting? (to fill in after the meeting)
-    * 
+    * search for similarity/diversity - try to add context to reign in representativity search results
