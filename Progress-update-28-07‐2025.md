@@ -17,6 +17,7 @@
 
 * What would you like to work on next week?
     * Coding articles in NVivo.
+    * Getting around to update the thesis methodology, conference mentions, years, etc.
     * Doing more writing on the thesis (same as last week)
 
 * What do you need help with from Veronika and Amélia?
