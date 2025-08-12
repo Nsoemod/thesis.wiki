@@ -22,11 +22,12 @@
     * Any observations or critiques are appreciated - anything crucial missing, etc. etc.
 
 * What are the agreements after this meeting? (to fill in after the meeting)
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+    * Correct stuff on Overleaf that Veronika has commented on
+        * Move Table I + II to appendix
+        * Make 3d visualisation of Table III
+        * Article section structure
+        * Fix title
+    * Refine 'representativity' search a bit more?
+    * Complete NeurIPS2024 Benchmarks and Datasets article list in appendix
+        * If an article is quoted or discussed in-depth, it should also be in the bibliography
+    * 1st draft of article done on 21st of August
