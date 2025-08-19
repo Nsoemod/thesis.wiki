@@ -11,10 +11,11 @@
     * Wrote a bit
 
 * What did you struggle with?
-    * Focus 
+    * Focus and sleep
 
 * What would you like to work on next week?
-    * Finish the thesis
+    * Finish annotation/coding of articles
+    * Finish writing of the thesis :)
 
 * Where do you need help from Veronika and Amelia?
     * Any observations or critiques are appreciated - anything crucial missing, etc. etc.
